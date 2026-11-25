@@ -1,0 +1,18 @@
+{
+  "actions": [
+    {
+      "command": {
+        "action": "sendInput",
+        "input": "\u001b[B\u001b[B\u001b[B\u001b[B\u001b[B\u0005\u0015\u007f\u0005\u0015\u007f\u0005\u0015\u007f\u0005\u0015\u007f\u0005\u0015\u007f\u0005\u0015"
+      },
+      "id": "User.sendInput.9D7AE9F4",
+      "name": "Clear agy prompt"
+    }
+  ],
+  "keybindings": [
+    {
+      "id": "User.sendInput.9D7AE9F4",
+      "keys": "ctrl+shift+backspace"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/settings.json",
+  "altScreenMode": "always",
+  "artifactReviewPolicy": "always-proceed",
+  "colorScheme": "dark",
+  "editorMode": "vim",
+  "notifications": true,
+  "permissions": {
+    "ask": [
+      "command(git push)",
+      "command(git reset --hard)",
+      "command(rm -rf)",
+      "command(Remove-Item -Recurse)"
+    ],
+    "deny": [
+      "write_file(.env)",
+      "write_file(.env.*)"
+    ]
+  },
+  "toolPermission": "always-proceed",
+  "vimInsertFirst": true
+}
