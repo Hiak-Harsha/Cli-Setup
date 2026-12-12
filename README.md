@@ -14,3 +14,7 @@ Personal configuration, safety rules, lifecycle hooks, and Windows Terminal keyb
 1. Copy `config/AGENTS.md`, `config/hooks.json`, and `config/hooks/safety_gate.py` into `%USERPROFILE%\.gemini\config\`.
 2. Merge `agy/settings.json` into `%USERPROFILE%\.gemini\antigravity-cli\settings.json`.
 3. Add the action and keybinding from `windows-terminal/keybinding.json` to your Windows Terminal `settings.json`.
+
+## License
+
+MIT License — see [LICENSE](LICENSE) for details.
